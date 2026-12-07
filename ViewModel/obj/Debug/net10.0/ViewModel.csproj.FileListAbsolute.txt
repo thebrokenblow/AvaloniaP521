@@ -1,0 +1,15 @@
+D:\Users\artem\RiderProjects\AvaloniaP521\ViewModel\bin\Debug\net10.0\ViewModel.deps.json
+D:\Users\artem\RiderProjects\AvaloniaP521\ViewModel\bin\Debug\net10.0\ViewModel.dll
+D:\Users\artem\RiderProjects\AvaloniaP521\ViewModel\bin\Debug\net10.0\ViewModel.pdb
+D:\Users\artem\RiderProjects\AvaloniaP521\ViewModel\bin\Debug\net10.0\Model.dll
+D:\Users\artem\RiderProjects\AvaloniaP521\ViewModel\bin\Debug\net10.0\Model.pdb
+D:\Users\artem\RiderProjects\AvaloniaP521\ViewModel\obj\Debug\net10.0\ViewModel.csproj.AssemblyReference.cache
+D:\Users\artem\RiderProjects\AvaloniaP521\ViewModel\obj\Debug\net10.0\ViewModel.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\artem\RiderProjects\AvaloniaP521\ViewModel\obj\Debug\net10.0\ViewModel.AssemblyInfoInputs.cache
+D:\Users\artem\RiderProjects\AvaloniaP521\ViewModel\obj\Debug\net10.0\ViewModel.AssemblyInfo.cs
+D:\Users\artem\RiderProjects\AvaloniaP521\ViewModel\obj\Debug\net10.0\ViewModel.csproj.CoreCompileInputs.cache
+D:\Users\artem\RiderProjects\AvaloniaP521\ViewModel\obj\Debug\net10.0\ViewModel.csproj.Up2Date
+D:\Users\artem\RiderProjects\AvaloniaP521\ViewModel\obj\Debug\net10.0\ViewModel.dll
+D:\Users\artem\RiderProjects\AvaloniaP521\ViewModel\obj\Debug\net10.0\refint\ViewModel.dll
+D:\Users\artem\RiderProjects\AvaloniaP521\ViewModel\obj\Debug\net10.0\ViewModel.pdb
+D:\Users\artem\RiderProjects\AvaloniaP521\ViewModel\obj\Debug\net10.0\ref\ViewModel.dll

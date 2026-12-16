@@ -3,7 +3,10 @@
   <component name="AvaloniaProject">
     <option name="projectPerEditor">
       <map>
+        <entry key="AvaloniaApplication1/App.axaml" value="AvaloniaApplication1/AvaloniaApplication1.csproj" />
         <entry key="AvaloniaApplication1/MainWindow.axaml" value="AvaloniaApplication1/AvaloniaApplication1.csproj" />
+        <entry key="Lesson2/App.axaml" value="Lesson2/Lesson2.csproj" />
+        <entry key="Lesson2/MainWindow.axaml" value="Lesson2/Lesson2.csproj" />
       </map>
     </option>
   </component>

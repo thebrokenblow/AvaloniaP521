@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "lMOIdwP2HlM=",
+  "dgSpecHash": "0qAkxCHXQto=",
   "success": true,
   "projectFilePath": "D:\\Users\\artem\\RiderProjects\\AvaloniaP521\\AvaloniaApplication1\\AvaloniaApplication1.csproj",
   "expectedPackageFiles": [
@@ -36,7 +36,7 @@
     {
       "code": "NU1903",
       "level": "Warning",
-      "message": "Package 'Tmds.DBus.Protocol' 0.21.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-xrw6-gwf8-vvr9",
+      "message": "У пакета \"Tmds.DBus.Protocol\" 0.21.2 есть известная уязвимость https://github.com/advisories/GHSA-xrw6-gwf8-vvr9 (уровень серьезности: высокий)",
       "projectPath": "D:\\Users\\artem\\RiderProjects\\AvaloniaP521\\AvaloniaApplication1\\AvaloniaApplication1.csproj",
       "warningLevel": 1,
       "filePath": "D:\\Users\\artem\\RiderProjects\\AvaloniaP521\\AvaloniaApplication1\\AvaloniaApplication1.csproj",

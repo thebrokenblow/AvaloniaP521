@@ -1,55 +1,35 @@
-﻿using System.ComponentModel;
-using System.Runtime.CompilerServices;
-using Model;
+﻿using Model;
+using System.Collections.ObjectModel;
 
 namespace ViewModel;
 
-public class MainViewModel : INotifyPropertyChanged
+public class MainViewModel
 {
-    public double Celsius
-    {
-        get
-        {
-            return celsius;
-        }
-        set
-        {
-            celsius = value;
+    public ObservableCollection<ShopItem> Cart { get; set; } = [];
 
-            var temperature = new Temperature();
-            Fahrenheit = temperature.CalculateFahrenheitTemperature(celsius);
-        }
+    public string Name { get; set; }
+    public int Count { get; set; }
+
+    public RelayCommand AddCommand { get; }
+    public RelayCommand RemoveCommand { get; } 
+    
+    public MainViewModel()
+    {
+        Cart.Add(new ShopItem { Name = "Бананы", Count = 10 });
+        AddCommand = new RelayCommand(_ => Add());
+        RemoveCommand = new RelayCommand((parameter) => Remove(parameter));
     }
     
-    public double Fahrenheit
+    private void Remove(object? parameter)
     {
-        get
+        if (parameter is ShopItem shopItem)
         {
-            return fahrenheit;
-        }
-        set
-        {
-            fahrenheit = value;
-            OnPropertyChanged();
+            Cart.Remove(shopItem);
         }
     }
 
-    private double celsius;
-    private double fahrenheit;
-    
-    
-    public event PropertyChangedEventHandler? PropertyChanged;
-
-    protected virtual void OnPropertyChanged([CallerMemberName] string? propertyName = null)
+    private void Add()
     {
-        PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
-    }
-
-    protected bool SetField<T>(ref T field, T value, [CallerMemberName] string? propertyName = null)
-    {
-        if (EqualityComparer<T>.Default.Equals(field, value)) return false;
-        field = value;
-        OnPropertyChanged(propertyName);
-        return true;
+        Cart.Add(new ShopItem { Name = Name, Count = Count });
     }
 }

@@ -2,8 +2,6 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AvaloniaApplication1", "AvaloniaApplication1\AvaloniaApplication1.csproj", "{24613ECC-86FF-4A56-8AE7-BEF18C00E0AB}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tests", "Tests\Tests.csproj", "{43BA614A-921D-4729-9981-5646FB503DAC}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Model", "Model\Model.csproj", "{47BDE6F2-6848-4ECD-BB63-7276506793C2}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ViewModel", "ViewModel\ViewModel.csproj", "{0705026C-8F5B-49C5-9EC4-1C525263F448}"
@@ -18,10 +16,6 @@ Global
 		{24613ECC-86FF-4A56-8AE7-BEF18C00E0AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{24613ECC-86FF-4A56-8AE7-BEF18C00E0AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{24613ECC-86FF-4A56-8AE7-BEF18C00E0AB}.Release|Any CPU.Build.0 = Release|Any CPU
-		{43BA614A-921D-4729-9981-5646FB503DAC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{43BA614A-921D-4729-9981-5646FB503DAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{43BA614A-921D-4729-9981-5646FB503DAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{43BA614A-921D-4729-9981-5646FB503DAC}.Release|Any CPU.Build.0 = Release|Any CPU
 		{47BDE6F2-6848-4ECD-BB63-7276506793C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{47BDE6F2-6848-4ECD-BB63-7276506793C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{47BDE6F2-6848-4ECD-BB63-7276506793C2}.Release|Any CPU.ActiveCfg = Release|Any CPU

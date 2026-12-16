@@ -13,3 +13,4 @@ D:\Users\artem\RiderProjects\AvaloniaP521\ViewModel\obj\Debug\net10.0\ViewModel.
 D:\Users\artem\RiderProjects\AvaloniaP521\ViewModel\obj\Debug\net10.0\refint\ViewModel.dll
 D:\Users\artem\RiderProjects\AvaloniaP521\ViewModel\obj\Debug\net10.0\ViewModel.pdb
 D:\Users\artem\RiderProjects\AvaloniaP521\ViewModel\obj\Debug\net10.0\ref\ViewModel.dll
+D:\Users\artem\RiderProjects\AvaloniaP521\ViewModel\obj\Debug\net10.0\ViewModel.sourcelink.json

@@ -9,3 +9,5 @@ D:\Users\artem\RiderProjects\AvaloniaP521\Model\obj\Debug\net10.0\Model.dll
 D:\Users\artem\RiderProjects\AvaloniaP521\Model\obj\Debug\net10.0\refint\Model.dll
 D:\Users\artem\RiderProjects\AvaloniaP521\Model\obj\Debug\net10.0\Model.pdb
 D:\Users\artem\RiderProjects\AvaloniaP521\Model\obj\Debug\net10.0\ref\Model.dll
+D:\Users\artem\RiderProjects\AvaloniaP521\Model\obj\Debug\net10.0\Model.sourcelink.json
+D:\Users\artem\RiderProjects\AvaloniaP521\Model\obj\Debug\net10.0\Model.csproj.Up2Date

@@ -7,18 +7,46 @@
         x:Class="AvaloniaApplication1.MainWindow"
         x:DataType="viewModel:MainViewModel"
         Title="AvaloniaApplication1">
-    <StackPanel >
-       <TextBlock Text="Конвертация температуры" FontSize="24" HorizontalAlignment="Center"/>
-       
-       <StackPanel>
-           <StackPanel Orientation="Horizontal">
-               <TextBlock Text="Цельсий: "/>
-               <TextBox Text="{Binding Path=Celsius}" />
-           </StackPanel>
-           <StackPanel Orientation="Horizontal">
-               <TextBlock Text="Фаренгейт: "  />
-               <TextBlock Text="{Binding Path=Fahrenheit}"  />
-           </StackPanel>
-       </StackPanel>
-    </StackPanel>
+    
+    <Design.DataContext>
+        <viewModel:MainViewModel/>
+    </Design.DataContext>
+    
+    <Grid RowDefinitions="*, 350">
+        <ScrollViewer Grid.Row="0">
+            <ItemsControl  ItemsSource="{Binding Path=Cart}" HorizontalAlignment="Center" Margin="0 50 0 0">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <StackPanel Orientation="Horizontal" >
+                            <StackPanel Orientation="Horizontal" Margin="0 0 10 0">
+                                <Label Content="Название: " Width="100"/>
+                                <TextBlock Text="{Binding Name}" Width="100"/>
+                            </StackPanel>
+                        
+                            <StackPanel Orientation="Horizontal" Margin="10 0 0 0">
+                                <Label Content="Количество: "  Width="100"/>
+                                <TextBlock Text="{Binding Count}" Width="100"/>
+                            </StackPanel>
+                        
+                            <Button Content="Удалить" Command="{Binding $parent[ItemsControl].((viewModel:MainViewModel)DataContext).RemoveCommand}" CommandParameter="{Binding}"/>
+                        </StackPanel>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+        
+        <StackPanel Grid.Row="1" HorizontalAlignment="Center" Width="500">
+            <StackPanel Orientation="Horizontal" Width="500">
+                <Label Content="Название: " Width="100"/>
+                <TextBox Text="{Binding Name}" Width="400"/>
+            </StackPanel>
+            
+            <StackPanel Orientation="Horizontal" Width="500" Margin="0 10 0 0">
+                <Label Content="Количество: " Width="100"/>
+                <TextBox Text="{Binding Count}" Width="50"/>
+            </StackPanel>
+            
+            <Button Content="Добавить" HorizontalAlignment="Center" Width="500" Margin="0 10 0 0" HorizontalContentAlignment="Center" Command="{Binding AddCommand}"/>
+        </StackPanel>
+    </Grid>
 </Window>

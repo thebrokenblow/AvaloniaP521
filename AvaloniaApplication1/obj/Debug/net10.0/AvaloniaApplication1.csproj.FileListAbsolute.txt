@@ -75,3 +75,5 @@ D:\Users\artem\RiderProjects\AvaloniaP521\AvaloniaApplication1\bin\Debug\net10.0
 D:\Users\artem\RiderProjects\AvaloniaP521\AvaloniaApplication1\bin\Debug\net10.0\ViewModel.dll
 D:\Users\artem\RiderProjects\AvaloniaP521\AvaloniaApplication1\bin\Debug\net10.0\ViewModel.pdb
 D:\Users\artem\RiderProjects\AvaloniaP521\AvaloniaApplication1\bin\Debug\net10.0\Model.pdb
+D:\Users\artem\RiderProjects\AvaloniaP521\AvaloniaApplication1\obj\Debug\net10.0\AvaloniaApplication1.sourcelink.json
+D:\Users\artem\RiderProjects\AvaloniaP521\AvaloniaApplication1\bin\Debug\net10.0\AvaloniaApplication1.runtimeconfig.dev.json

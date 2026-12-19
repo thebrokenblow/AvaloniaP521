@@ -1,6 +1,6 @@
 ﻿using System.Windows.Input;
 
-namespace ViewModel;
+namespace ViewModel.Lesson3;
 
 public class RelayCommand(Action<object?> execute, Func<bool>? canExecute = null) : ICommand
 {

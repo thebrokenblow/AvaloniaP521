@@ -1,0 +1,30 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:viewModel="clr-namespace:ViewModel.Lesson4;assembly=ViewModel.Lesson4"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="View.Lesson4.MainWindow"
+        x:DataType="viewModel:MainViewModel"
+        Title="View.Lesson4">
+    <Design.DataContext>
+        <viewModel:MainViewModel/>
+    </Design.DataContext>
+
+    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Label Content="Имя: " Width="80" VerticalAlignment="Center" VerticalContentAlignment="Center"/>
+            <TextBox Text="{Binding FirstName}" Width="300"/>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center" Margin=" 0 10 0 0">
+            <Label Content="Фамилия: " Width="80" VerticalAlignment="Center" VerticalContentAlignment="Center"/>
+            <TextBox Text="{Binding LastName}" Width="300"/>
+        </StackPanel>
+        
+        <Button Command="{Binding AddCommand}" 
+                Content="Сохранить" HorizontalContentAlignment="Center"
+                HorizontalAlignment="Center" 
+                Width="300"
+                Margin="0 10 0  0"/>
+    </StackPanel>
+</Window>

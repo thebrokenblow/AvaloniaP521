@@ -1,0 +1,85 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:viewmodel="clr-namespace:ViewModel.Lesson3;assembly=ViewModel.Lesson3"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="View.Lesson3.MainWindow"
+        x:DataType="viewmodel:MainViewModel"
+        x:Name="root"
+        Title="View.Lesson3">
+    <Design.DataContext>
+        <viewmodel:MainViewModel/>
+    </Design.DataContext>
+
+    <Grid RowDefinitions="*, 350">
+        <ScrollViewer Grid.Row="0" Margin="0 30 0 0">
+            <ItemsControl ItemsSource="{Binding Cart}"
+                          HorizontalAlignment="Stretch"
+                          VerticalAlignment="Top">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate x:DataType="viewmodel:ShopItemVm">
+                        <StackPanel Orientation="Horizontal"
+                                    HorizontalAlignment="Center"
+                                    VerticalAlignment="Center"
+                                    Margin="0 8">
+                            <StackPanel Orientation="Horizontal"
+                                        Margin="0 0 10 0"
+                                        VerticalAlignment="Center">
+                                <Label Content="Название: "
+                                       Width="100"
+                                       VerticalAlignment="Center"
+                                       VerticalContentAlignment="Center"/>
+                                <TextBlock Text="{Binding Name}"
+                                           Width="100"
+                                           VerticalAlignment="Center"
+                                           TextAlignment="Center"/>
+                            </StackPanel>
+
+                            <StackPanel Orientation="Horizontal"
+                                        Margin="10 0 0 0"
+                                        VerticalAlignment="Center">
+                                <Label Content="Количество: "
+                                       Width="100"
+                                       VerticalAlignment="Center"
+                                       VerticalContentAlignment="Center"/>
+                                <TextBlock Text="{Binding Count}"
+                                           Width="100"
+                                           VerticalAlignment="Center"
+                                           TextAlignment="Center"/>
+                            </StackPanel>
+
+                            <Button Content="Удалить"
+                                    VerticalAlignment="Center"
+                                    Command="{Binding Path=#root.((viewmodel:MainViewModel)DataContext).RemoveCommand}"
+                                    CommandParameter="{Binding .}"/>
+                        </StackPanel>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+
+        <StackPanel Grid.Row="1"
+                    Margin="0 0 0 30"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Bottom"
+                    Width="500">
+            <StackPanel Orientation="Horizontal" Width="500">
+                <Label Content="Название: " Width="100"/>
+                <TextBox Text="{Binding Name}" Width="400"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Width="500" Margin="0 10 0 0">
+                <Label Content="Количество: " Width="100"/>
+                <TextBox Text="{Binding Count}" Width="50"/>
+            </StackPanel>
+
+            <Button Content="Добавить"
+                    HorizontalAlignment="Center"
+                    Width="500"
+                    Margin="0 10 0 0"
+                    HorizontalContentAlignment="Center"
+                    Command="{Binding AddCommand}"/>
+        </StackPanel>
+    </Grid>
+</Window>

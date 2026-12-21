@@ -12,7 +12,7 @@
         <viewmodel:MainViewModel/>
     </Design.DataContext>
 
-    <Grid RowDefinitions="*, 350">
+    <Grid RowDefinitions="Auto, 350">
         <ScrollViewer Grid.Row="0" Margin="0 30 0 0">
             <ItemsControl ItemsSource="{Binding Cart}"
                           HorizontalAlignment="Stretch"
@@ -30,7 +30,8 @@
                                        Width="100"
                                        VerticalAlignment="Center"
                                        VerticalContentAlignment="Center"/>
-                                <TextBlock Text="{Binding Name}"
+                                <TextBlock 
+                                    Text="{Binding Name}"
                                            Width="100"
                                            VerticalAlignment="Center"
                                            TextAlignment="Center"/>
@@ -43,7 +44,8 @@
                                        Width="100"
                                        VerticalAlignment="Center"
                                        VerticalContentAlignment="Center"/>
-                                <TextBlock Text="{Binding Count}"
+                                <TextBlock 
+                                    Text="{Binding Count}"
                                            Width="100"
                                            VerticalAlignment="Center"
                                            TextAlignment="Center"/>
@@ -66,12 +68,12 @@
                     Width="500">
             <StackPanel Orientation="Horizontal" Width="500">
                 <Label Content="Название: " Width="100"/>
-                <TextBox Text="{Binding Name}" Width="400"/>
+                <TextBox x:CompileBindings="False" Text="{Binding Name}" Width="400"/>
             </StackPanel>
 
             <StackPanel Orientation="Horizontal" Width="500" Margin="0 10 0 0">
                 <Label Content="Количество: " Width="100"/>
-                <TextBox Text="{Binding Count}" Width="50"/>
+                <TextBox x:CompileBindings="False" Text="{Binding Count}" Width="50"/>
             </StackPanel>
 
             <Button Content="Добавить"

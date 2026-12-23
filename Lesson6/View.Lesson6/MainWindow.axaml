@@ -1,0 +1,52 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:vm="clr-namespace:ViewModel.Lesson6;assembly=ViewModel.Lesson6"
+        xmlns:components="clr-namespace:View.Lesson6.Components"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="View.Lesson6.MainWindow"
+        x:DataType="vm:MainWindowViewModel"
+        Title="View.Lesson6">
+
+    <Design.DataContext>
+        <vm:MainWindowViewModel/>
+    </Design.DataContext>
+
+    <Grid ColumnDefinitions="*,*" Margin="16">
+
+        <!-- ЛЕВАЯ КОЛОНКА: полный список -->
+        <Grid Grid.Column="0"
+              RowDefinitions="Auto,*"
+              Margin="0 0 12 0">
+
+            <TextBlock Grid.Row="0"
+                       Text="Полный вид"
+                       FontSize="16" FontWeight="Bold"
+                       Margin="0 0 0 8"/>
+
+            <ScrollViewer Grid.Row="1">
+                <ItemsControl ItemsSource="{Binding Products}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <components:ProductCard
+                                NameProduct="{Binding Name}"
+                                Description="{Binding Description}"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </ScrollViewer>
+        </Grid>
+
+        <StackPanel Grid.Column="1">
+            <!-- Карточка вне списка с ручными данными -->
+            <TextBlock Text="Специальные предложения"
+                       FontSize="16" FontWeight="Bold"
+                       Margin="0 16 0 8"/>
+
+            <components:ProductCard
+                NameProduct="Подарочный набор"
+                Description="Собран вручную, 5 позиций"/>
+        </StackPanel> 
+    </Grid>
+</Window>

@@ -1,0 +1,27 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:vm="clr-namespace:ViewModel.Lesson7;assembly=ViewModel.Lesson7"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="View.Lesson7.MainWindow"
+        x:DataType="vm:RegistrationViewModel"
+        Title="View.Lesson7">
+    <StackPanel Margin="20" Spacing="12">
+        <TextBlock Text="Регистрация" FontSize="18" FontWeight="Bold"/>
+
+        <TextBox Text="{Binding Name}" MaxLength="20"
+                 PlaceholderText="Имя"/>
+
+        <TextBox Text="{Binding Email}"
+                 PlaceholderText="Email"/>
+
+        <Button Content="Отправить"
+                Command="{Binding SubmitCommand}"
+                HorizontalAlignment="Stretch"/>
+
+        <TextBlock Text="{Binding StatusMessage}"
+                   TextWrapping="Wrap"
+                   Foreground="Gray"/>
+    </StackPanel>
+</Window>
